@@ -47,3 +47,4 @@ alias la='ls -A'
 alias l='ls -CF'
 
 export PATH="$PATH:/opt/nvim-linux-arm64/bin"
+export PATH="$HOME/.local/opt/nvim-0.11.3/bin:$PATH"
