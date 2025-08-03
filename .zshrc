@@ -27,6 +27,7 @@ _comp_options+=(globdots)		# Include hidden files.
 
 source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source ~/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh
+source /usr/share/autojump/autojump.sh
 
 
 # enable color support of ls and also add handy aliases
@@ -45,6 +46,7 @@ fi
 alias ll='ls -alF'
 alias la='ls -A'
 alias l='ls -CF'
+alias vim='nvim'
 
 export PATH="$PATH:/opt/nvim-linux-arm64/bin"
 export PATH="$HOME/.local/opt/nvim-0.11.3/bin:$PATH"
